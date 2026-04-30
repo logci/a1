@@ -471,10 +471,14 @@ ${categorySections}
 ✧･ﾟ: *Aashif Xeon* ･ﾟ✧
       💗 Made with love 💗`;
 
+ codex/update-whatsapp-bot-to-attach-tag-and-logo-v7i2rp
+      const taguser = `@${sender.split("@s.whatsapp.net")[0]}`;
+ main
       const logo = "https://i.ibb.co/5Xjj5sxz/tourl-1777040577237.jpg";
 
       const giftedMess = {
         image: { url: logo },
+  codex/update-whatsapp-bot-to-attach-tag-and-logo-v7i2rp
         caption: `${menu.trim()}\n\n> *${botFooter}*`,
         contextInfo: {
           forwardingScore: 5,
@@ -484,7 +488,10 @@ ${categorySections}
             newsletterName: botName,
             serverMessageId: 0,
           },
-        },
+        }
+        caption: `${taguser}\n\n${menu.trim()}\n\n> *${botFooter}*`,
+        mentions: [sender],
+ main
       };
       await Gifted.sendMessage(from, giftedMess, { quoted: mek });
 
