@@ -471,9 +471,13 @@ ${categorySections}
 ✧･ﾟ: *Aashif Xeon* ･ﾟ✧
       💗 Made with love 💗`;
 
+      const taguser = `@${sender.split("@s.whatsapp.net")[0]}`;
+      const logo = "https://i.ibb.co/5Xjj5sxz/tourl-1777040577237.jpg";
+
       const giftedMess = {
-        image: { url: "https://i.ibb.co/5Xjj5sxz/tourl-1777040577237.jpg" },
-        caption: `${menu.trim()}\n\n> *${botFooter}*`,
+        image: { url: logo },
+        caption: `${taguser}\n\n${menu.trim()}\n\n> *${botFooter}*`,
+        mentions: [sender],
       };
       await Gifted.sendMessage(from, giftedMess, { quoted: mek });
 
