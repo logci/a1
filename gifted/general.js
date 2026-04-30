@@ -471,9 +471,20 @@ ${categorySections}
 ✧･ﾟ: *Aashif Xeon* ･ﾟ✧
       💗 Made with love 💗`;
 
+      const logo = "https://i.ibb.co/5Xjj5sxz/tourl-1777040577237.jpg";
+
       const giftedMess = {
-        image: { url: "https://i.ibb.co/5Xjj5sxz/tourl-1777040577237.jpg" },
+        image: { url: logo },
         caption: `${menu.trim()}\n\n> *${botFooter}*`,
+        contextInfo: {
+          forwardingScore: 5,
+          isForwarded: true,
+          forwardedNewsletterMessageInfo: {
+            newsletterJid: newsletterJid,
+            newsletterName: botName,
+            serverMessageId: 0,
+          },
+        },
       };
       await Gifted.sendMessage(from, giftedMess, { quoted: mek });
 
