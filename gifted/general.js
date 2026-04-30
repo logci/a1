@@ -471,9 +471,14 @@ ${categorySections}
 ✧･ﾟ: *Aashif Xeon* ･ﾟ✧
       💗 Made with love 💗`;
 
+      const logo = "https://i.ibb.co/5Xjj5sxz/tourl-1777040577237.jpg";
+
+      const channelHeader = `WhatsApp ✅ • Status
+Contact: Draft by AS - 2024`;
+
       const giftedMess = {
-        image: { url: "https://i.ibb.co/5Xjj5sxz/tourl-1777040577237.jpg" },
-        caption: `${menu.trim()}\n\n> *${botFooter}*`,
+        image: { url: logo },
+        caption: `${channelHeader}\n\n${menu.trim()}\n\n> *${botFooter}*`,
       };
       await Gifted.sendMessage(from, giftedMess, { quoted: mek });
 
